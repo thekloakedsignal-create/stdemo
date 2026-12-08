@@ -1,0 +1,6 @@
+# Server-side secret — set via environment, never commit real values
+VLLM_API_KEY=
+
+# Optional overrides (defaults already point at your Featherless instance)
+# VLLM_BASE_URL=https://3dt9tbv9v5-8000.proxy.us2.featherless.cloud/v1
+# VLLM_MODEL=RoseG/StreetChat-v3.36ti
